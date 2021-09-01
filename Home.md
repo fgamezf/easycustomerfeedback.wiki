@@ -3,7 +3,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
-<div style="text-align:center;"><img src="https://eventicrea.es/wp-content/uploads/2021/08/person-2385787_1280.jpg" alt="" class="img-responsive" width="100%"></div>
+<div style="text-align:center;"><img src="https://eventicrea.es/wp-content/uploads/2021/09/annotated_image.jpg" alt="" class="img-responsive" width="100%"></div>
 <!-- /wp:html -->
 
 <!-- wp:paragraph -->
