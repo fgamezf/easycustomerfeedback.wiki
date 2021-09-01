@@ -39,7 +39,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
-<div style="text-align:center;"><img src="https://eventicrea.es/wp-content/uploads/2021/08/easycf-1024x597.png" alt="" class="img-responsive wp-image-2950" width="100%"></div>
+<div style="text-align:center;"><img src="https://eventicrea.es/wp-content/uploads/2021/09/easycf_dashboard.jpg" alt="" class="img-responsive wp-image-2950" width="100%"></div>
 <!-- /wp:html -->
 
 <!-- wp:paragraph -->
